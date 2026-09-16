@@ -11,7 +11,7 @@
 > A light-blue fox coding quietly in a foggy forest...
 > Night time, soft wind, and glowing screen 🌲✨
 
-- 🦊 Now Learning Laravel & Flutter
+- 🦊 Now Learning Next.js & Flutter
 - 🌙 Prefers coding at night
 - 💻 Building calm & useful projects
 - ❄️ Soft energy, strong consistency
